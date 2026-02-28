@@ -1,0 +1,13 @@
+{
+  "token": {
+    "colorPrimary": "#1677ff",
+    "borderRadius": 6,
+    "wireframe": false,
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "fontSize": 14,
+    "lineHeight": 1.5715,
+    "colorTextBase": "rgba(0, 0, 0, 0.88)",
+    "colorBgBase": "#ffffff",
+    "boxShadow": "0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 9px 28px 8px rgba(0, 0, 0, 0.05)"
+  }
+}

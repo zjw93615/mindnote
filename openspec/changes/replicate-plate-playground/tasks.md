@@ -1,0 +1,30 @@
+# Tasks: Replicate Plate Playground UI
+
+- [ ] **Dependencies**: Install required packages.
+    -   `npm install cmdk @radix-ui/react-toolbar @radix-ui/react-popover @radix-ui/react-tooltip @radix-ui/react-dropdown-menu lucide-react tailwindcss-animate clsx tailwind-merge`
+- [ ] **Styles**: Verify `index.css` and `tailwind.config.js` for Shadcn theme compatibility.
+- [ ] **Component: Fixed Toolbar**:
+    -   Update `Toolbar.tsx` to include groups: History, Formatting, Lists, Alignment, Insert, AI.
+    -   Implement dropdowns for Heading levels and More options.
+    -   Style buttons with Shadcn `ghost` / `secondary` variants.
+- [ ] **Component: Floating Toolbar**:
+    -   Create `FloatingToolbar.tsx`.
+    -   Implement logic to show/hide based on text selection (non-collapsed).
+    -   Include basic formatting + AI "Ask" button.
+- [ ] **Component: Slash Command**:
+    -   Create `SlashCommand.tsx` using `cmdk`.
+    -   Implement trigger logic (detect `/` at start of block).
+    -   Populate commands: Heading 1-3, List, Quote, Code Block, Table, Image.
+- [ ] **Component: Link Tooltip**:
+    -   Create `LinkTooltip.tsx` using `@radix-ui/react-popover`.
+    -   Show on link selection/click.
+    -   Allow editing URL and text.
+- [ ] **Integration**:
+    -   Update `PlateEditor.tsx` to render `FloatingToolbar`, `SlashCommand`, and `LinkTooltip`.
+    -   Ensure `PlateContent` styling matches the Playground (padding, typography).
+- [ ] **Verification**:
+    -   Test all toolbar buttons.
+    -   Test floating toolbar appearance/disappearance.
+    -   Test slash command insertion.
+    -   Test link editing.
+    -   Test AI integration in both toolbars.

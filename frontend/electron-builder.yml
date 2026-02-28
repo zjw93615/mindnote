@@ -1,0 +1,11 @@
+appId: com.mindnote.app
+productName: MindNote
+directories:
+  output: release/${version}
+files:
+  - dist
+  - dist-electron
+mac:
+  target: dmg
+win:
+  target: nsis

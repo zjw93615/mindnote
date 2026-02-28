@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+asyncpg
+redis
+minio
+PyJWT
+passlib[bcrypt]
+bcrypt==4.0.1
+python-multipart
+python-dotenv
+pydantic-settings
+email-validator
+openai
+httpx
+greenlet
